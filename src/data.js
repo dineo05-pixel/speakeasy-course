@@ -3,10 +3,10 @@
 export const PEOPLE = {
   tom: { name: 'Tom Reid', short: 'Tom', city: 'London', role: 'Program manager · London', accent: 'British English · Chairperson', intro: 'VO-0-4-tom' },
   anna: { name: 'Anna Kowalska', short: 'Anna', city: 'Warsaw', role: 'Developer · Warsaw', accent: 'Polish-accented English', intro: 'VO-0-4-anna' },
-  hiroshi: { name: 'Hiroshi Sato', short: 'Hiroshi', city: 'Tokyo', role: 'Project manager · Tokyo', accent: 'Japanese-accented English', intro: 'VO-0-4-hiroshi-pad' },
-  mike: { name: 'Mike Brennan', short: 'Mike', city: 'Dallas', role: 'Finance lead · Dallas', accent: 'Southern US English', intro: 'VO-0-4-mike-pad' },
-  priya: { name: 'Priya Nair', short: 'Priya', city: 'Bengaluru', role: 'Test lead · Bengaluru', accent: 'Indian English', intro: 'VO-0-4-priya-pad' },
-  callum: { name: 'Callum Fraser', short: 'Callum', city: 'Edinburgh', role: 'Account manager · Edinburgh', accent: 'Scottish English', intro: 'VO-0-4-callum-pad' },
+  hiroshi: { name: 'Hiroshi Sato', short: 'Hiroshi', city: 'Tokyo', role: 'Project manager · Tokyo', accent: 'Japanese-accented English', intro: 'VO-0-4-hiroshi-full' },
+  mike: { name: 'Mike Brennan', short: 'Mike', city: 'Dallas', role: 'Finance lead · Dallas', accent: 'Southern US English', intro: 'VO-0-4-mike-full' },
+  priya: { name: 'Priya Nair', short: 'Priya', city: 'Bengaluru', role: 'Test lead · Bengaluru', accent: 'Indian English', intro: 'VO-0-4-priya-full' },
+  callum: { name: 'Callum Fraser', short: 'Callum', city: 'Edinburgh', role: 'Account manager · Edinburgh', accent: 'Scottish English', intro: 'VO-0-4-callum-full' },
   laura: { name: 'Laura Bianchi', short: 'Laura', city: 'Milan', role: 'Operations coordinator · Milan', accent: "That's you. You'll give the Milan update", intro: null },
 }
 export const ORDER = ['tom', 'anna', 'hiroshi', 'mike', 'priya', 'callum', 'laura']

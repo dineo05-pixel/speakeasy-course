@@ -79,11 +79,12 @@ export function useIntro() {
   const a = useRef(null)
   const [playing, setPlaying] = useState(null)
   const play = (key, file) => {
-    if (!a.current) a.current = new Audio()
-    a.current.pause()
-    a.current.src = `/audio/${file}.mp3`
-    a.current.onended = () => setPlaying(null)
-    a.current.play().catch(() => setPlaying(null))
+    if (a.current) a.current.pause()
+    const el = new Audio(`/audio/${file}.mp3`)
+    el.preload = 'auto'
+    el.onended = () => setPlaying(null)
+    a.current = el
+    el.play().catch(() => setPlaying(null))
     setPlaying(key)
   }
   useEffect(() => () => a.current && a.current.pause(), [])
